@@ -1,0 +1,113 @@
+.elemento {
+  width: 60px;
+  height: 60px;
+  font-family: "Monserrat", sans-serif;
+  padding: 2px;
+  margin-top: 4px;
+  margin-left: 5px;
+  margin-right: 4.3px;
+}
+@font-face {
+  font-family: "Monserrat";
+  src: url("../fuentes/Montserrat/static/Montserrat-SemiBold.ttf");
+}
+h1 {
+  font-family: "Monserrat", sans-serif;
+}
+
+.numero {
+  float: left;
+  font-size: 10px;
+}
+
+.masa {
+  float: right;
+  font-size: 10px;
+}
+
+.simbolo {
+  text-align: center;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.nombre {
+  text-align: center;
+  font-size: 10px;
+}
+
+.naraja {
+  background-color: #f58021;
+}
+
+.rosa {
+  background-color: #ed1944;
+  color: #fffcfc;
+}
+
+.morado {
+  background-color: #781e77;
+  color: #fffcfc;
+}
+.verde {
+  background-color: #006a36;
+  color: #fffcfc;
+}
+
+.azulb {
+  background-color: #0088ce;
+  color: #fffcfc;
+}
+
+.verderaro {
+  background-color: #a2b427;
+}
+
+.azulf {
+  background-color: #002a4e;
+  color: #fffcfc;
+}
+
+.amarillo {
+  background-color: #fdba12;
+}
+.beige {
+  background-color: #cbd48e;
+  
+}
+.azulver {
+  background-color: #67a484;
+}
+
+.bordederecho {
+  float: right;
+  
+}
+
+.bordeizquierdi {
+  float: left;
+  
+}
+
+.fila {
+  height: 75px;
+  margin-left: 70px;
+  margin-right: 70px;
+}
+
+.vacio {
+  width: 60px;
+  height: 60px;
+  margin: 4px;
+  float: left;
+  visibility: hidden; 
+}
+.fila2 {
+  margin-left: 220px;
+  height: 75px;
+
+}
+.margin{
+  margin-top: 60px;
+
+}
